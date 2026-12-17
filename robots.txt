@@ -1,0 +1,5 @@
+# Tous les robots, y compris les robots d'IA, sont autorisés.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.collaborateur-exceptionnel.fr/sitemap.xml
